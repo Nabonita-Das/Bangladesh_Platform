@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-480 60 2560 860" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Stethoscope, red heart and a paper family on a light blue background">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="-440" y1="0" x2="2040" y2="1000">
+      <stop offset="0" stop-color="#d4ecf4"/>
+      <stop offset="1" stop-color="#a9d3e3"/>
+    </linearGradient>
+    <radialGradient id="heart" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#f0626a"/>
+      <stop offset="0.55" stop-color="#d0222e"/>
+      <stop offset="1" stop-color="#8e0f18"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f6f8"/>
+      <stop offset="0.5" stop-color="#9aa4ad"/>
+      <stop offset="1" stop-color="#e3e7ea"/>
+    </linearGradient>
+    <radialGradient id="chest" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#b7c0c8"/>
+      <stop offset="1" stop-color="#6c7780"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="10" dy="14" stdDeviation="10" flood-color="#2b5d70" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect x="-480" y="0" width="2560" height="1000" fill="url(#bg)"/>
+
+  <!-- paper family -->
+  <g fill="#ffffff" filter="url(#shadow)">
+    <!-- father -->
+    <circle cx="640" cy="250" r="38"/>
+    <path d="M590 300 h100 q18 0 22 18 l26 120 -24 8 -26 -86 v240 h-36 v-150 h-20 v150 h-36 v-240 l-26 86 -24 -8 26 -120 q4 -18 18 -18z"/>
+    <!-- girl -->
+    <circle cx="762" cy="398" r="26"/>
+    <circle cx="738" cy="380" r="12"/><circle cx="786" cy="380" r="12"/>
+    <path d="M740 430 h44 l30 120 h-30 v80 h-22 v-80 h-4 v80 h-22 v-80 h-30z"/>
+    <!-- boy -->
+    <circle cx="868" cy="388" r="28"/>
+    <path d="M840 424 h56 q12 0 14 12 l12 90 -18 4 -12 -60 v160 h-26 v-100 h-8 v100 h-26 v-160 l-12 60 -18 -4 12 -90 q2 -12 14 -12z"/>
+    <!-- mother -->
+    <circle cx="990" cy="268" r="36"/>
+    <path d="M960 316 h60 q16 0 20 16 l24 110 -22 8 -22 -76 46 190 h-46 v100 h-30 v-100 h-12 v100 h-30 v-100 h-46 l46 -190 -22 76 -22 -8 24 -110 q4 -16 20 -16z"/>
+    <!-- joined hands -->
+    <rect x="712" y="442" width="40" height="14" rx="7"/>
+    <rect x="808" y="456" width="40" height="14" rx="7"/>
+    <rect x="912" y="448" width="46" height="14" rx="7"/>
+  </g>
+
+  <!-- stethoscope tubing -->
+  <g fill="none" stroke-linecap="round" filter="url(#shadow)">
+    <!-- metal ear tubes -->
+    <path d="M300 130 C250 250 250 420 300 520" stroke="url(#metal)" stroke-width="16"/>
+    <path d="M470 130 C520 250 520 420 470 520" stroke="url(#metal)" stroke-width="16"/>
+    <!-- black tubing -->
+    <path d="M300 520 C300 640 470 640 470 520" stroke="#1d2328" stroke-width="30"/>
+    <path d="M385 630 C385 760 400 860 560 880 C760 905 900 840 900 720 C900 590 700 580 640 680 C590 770 700 880 880 860 C1000 846 1080 800 1130 760" stroke="#1d2328" stroke-width="30"/>
+  </g>
+  <!-- ear tips -->
+  <g filter="url(#shadow)">
+    <rect x="270" y="100" width="48" height="36" rx="16" fill="#f7f7f5"/>
+    <rect x="452" y="100" width="48" height="36" rx="16" fill="#f7f7f5"/>
+  </g>
+  <!-- chest piece -->
+  <g filter="url(#shadow)">
+    <rect x="1110" y="740" width="70" height="24" rx="8" fill="url(#metal)" transform="rotate(-30 1145 752)"/>
+    <circle cx="1240" cy="700" r="92" fill="#20262b"/>
+    <circle cx="1240" cy="700" r="78" fill="url(#chest)"/>
+    <circle cx="1240" cy="700" r="36" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="5"/>
+  </g>
+
+  <!-- red heart -->
+  <path filter="url(#shadow)" fill="url(#heart)" d="M1110 380 C1110 300 1210 270 1255 340 C1300 270 1400 300 1400 380 C1400 470 1310 540 1255 610 C1200 540 1110 470 1110 380 Z" transform="translate(60 -90)"/>
+  <ellipse transform="translate(60 -90) rotate(-30 1180 360)" cx="1180" cy="360" rx="34" ry="18" fill="#ffffff" fill-opacity="0.35"/>
+</svg>

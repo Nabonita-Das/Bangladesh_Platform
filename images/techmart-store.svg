@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Bright modern TechMart Bangladesh electronics store with laptops and phones on display">
+  <defs>
+    <linearGradient id="mall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2f36"/>
+      <stop offset="1" stop-color="#16191d"/>
+    </linearGradient>
+    <linearGradient id="inside" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8edf2"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9dde2"/>
+      <stop offset="1" stop-color="#f6f7f8"/>
+    </linearGradient>
+    <linearGradient id="sign" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d3b8c"/>
+      <stop offset="0.5" stop-color="#1757c9"/>
+      <stop offset="1" stop-color="#0d3b8c"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fb6ff"/>
+      <stop offset="1" stop-color="#0a4fb3"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="laptop">
+      <rect x="-60" y="-80" width="120" height="76" rx="6" fill="#1b1f24"/>
+      <rect x="-53" y="-74" width="106" height="64" rx="3" fill="url(#screen)"/>
+      <path d="M-74 -4 h148 l-10 12 h-128z" fill="#b9c0c7"/>
+    </g>
+    <g id="phone">
+      <rect x="-14" y="-52" width="28" height="52" rx="5" fill="#1b1f24"/>
+      <rect x="-11" y="-48" width="22" height="42" rx="3" fill="url(#screen)"/>
+    </g>
+    <g id="shelf">
+      <rect x="0" y="0" width="300" height="10" fill="#cfd6dd"/>
+      <g fill="#5d6873">
+        <rect x="14" y="-40" width="30" height="40" rx="3"/><rect x="52" y="-34" width="26" height="34" rx="3"/>
+        <rect x="86" y="-44" width="34" height="44" rx="3" fill="#2f78d8"/><rect x="128" y="-36" width="28" height="36" rx="3"/>
+        <rect x="164" y="-42" width="30" height="42" rx="3" fill="#8a96a1"/><rect x="202" y="-34" width="26" height="34" rx="3"/>
+        <rect x="236" y="-44" width="30" height="44" rx="3" fill="#2f78d8"/><rect x="272" y="-30" width="22" height="30" rx="3"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- mall wall -->
+  <rect width="2400" height="800" fill="url(#mall)"/>
+  <g fill="#fff8dc" opacity="0.9">
+    <circle cx="300" cy="40" r="7"/><circle cx="700" cy="40" r="7"/><circle cx="1100" cy="40" r="7"/>
+    <circle cx="1500" cy="40" r="7"/><circle cx="1900" cy="40" r="7"/><circle cx="2200" cy="40" r="7"/>
+  </g>
+
+  <!-- shop interior -->
+  <rect x="380" y="150" width="1640" height="560" fill="url(#inside)"/>
+  <!-- ceiling lights -->
+  <g fill="#ffffff" filter="url(#glow)">
+    <rect x="700" y="196" width="220" height="10" rx="5"/><rect x="1090" y="196" width="220" height="10" rx="5"/>
+    <rect x="1480" y="196" width="220" height="10" rx="5"/>
+  </g>
+  <!-- back wall shelves -->
+  <use href="#shelf" x="430" y="330"/><use href="#shelf" x="430" y="420"/><use href="#shelf" x="430" y="510"/>
+  <use href="#shelf" x="1670" y="330"/><use href="#shelf" x="1670" y="420"/><use href="#shelf" x="1670" y="510"/>
+  <!-- big wall screen -->
+  <rect x="1050" y="250" width="300" height="180" rx="10" fill="#1b1f24"/>
+  <rect x="1062" y="262" width="276" height="156" rx="5" fill="url(#screen)"/>
+  <circle cx="1170" cy="340" r="36" fill="#f42a41"/>
+  <rect x="1062" y="262" width="276" height="156" rx="5" fill="#006a4e" opacity="0.0"/>
+  <!-- service counter -->
+  <rect x="1000" y="470" width="400" height="110" rx="10" fill="#ffffff" stroke="#d3dae1" stroke-width="4"/>
+  <rect x="1000" y="470" width="400" height="16" rx="8" fill="#1757c9"/>
+
+  <!-- display tables with laptops and phones -->
+  <g>
+    <rect x="560" y="600" width="340" height="80" rx="8" fill="#20252b"/>
+    <rect x="560" y="592" width="340" height="14" rx="6" fill="#f2f4f6"/>
+    <use href="#laptop" x="640" y="594"/><use href="#phone" x="730" y="594"/><use href="#laptop" x="820" y="594"/>
+    <rect x="1500" y="600" width="340" height="80" rx="8" fill="#20252b"/>
+    <rect x="1500" y="592" width="340" height="14" rx="6" fill="#f2f4f6"/>
+    <use href="#laptop" x="1580" y="594"/><use href="#phone" x="1670" y="594"/><use href="#laptop" x="1760" y="594"/>
+  </g>
+
+  <!-- floor -->
+  <rect x="0" y="700" width="2400" height="100" fill="url(#floor)"/>
+  <g stroke="#c4cad0" stroke-width="2">
+    <line x1="0" y1="740" x2="2400" y2="740"/><line x1="400" y1="700" x2="300" y2="800"/>
+    <line x1="1200" y1="700" x2="1200" y2="800"/><line x1="2000" y1="700" x2="2100" y2="800"/>
+  </g>
+
+  <!-- glass front and frame -->
+  <rect x="380" y="150" width="1640" height="560" fill="url(#glass)"/>
+  <g fill="#0f1215">
+    <rect x="360" y="70" width="20" height="640"/><rect x="2020" y="70" width="20" height="640"/>
+    <rect x="940" y="150" width="8" height="560" opacity="0.6"/><rect x="1452" y="150" width="8" height="560" opacity="0.6"/>
+  </g>
+
+  <!-- sign -->
+  <rect x="360" y="70" width="1680" height="80" fill="#0f1215"/>
+  <rect x="700" y="84" width="1000" height="56" rx="6" fill="url(#sign)"/>
+  <g filter="url(#glow)" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif">
+    <text x="1200" y="128" text-anchor="middle" font-size="46" font-weight="700" letter-spacing="3">TechMart <tspan font-weight="400" font-size="34">BANGLADESH</tspan></text>
+  </g>
+</svg>
